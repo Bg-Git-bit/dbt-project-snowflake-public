@@ -1,0 +1,13 @@
+Ecommerce:
+  outputs:
+    dev:
+      account: IOQJIAK-NW72480
+      database: ecommerce_db
+      password: Kabhikabhi@29156
+      role: dbt_project_admin
+      schema: RAW
+      threads: 1
+      type: snowflake
+      user: SHUBHAM
+      warehouse: compute_wh
+  target: dev
